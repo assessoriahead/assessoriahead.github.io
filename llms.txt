@@ -14,7 +14,7 @@
 
 ## Como funciona
 1. Contato pelo WhatsApp.
-2. Cliente tira o extrato do Serasa (a HEAD envia vídeo com o passo a passo).
+2. Cliente tira o extrato do Serasa pelo app (vídeo com o passo a passo no site: https://assessoriahead.github.io/#video).
 3. Análise gratuita, incluindo as datas de todas as negativações.
 4. Se fizer sentido, organização dos documentos e assinaturas (Gov.br ou foto).
 5. Acompanhamento pelo WhatsApp.

@@ -58,24 +58,24 @@ h2.title{font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:
 
 /* header */
 .nav{position:sticky;top:0;z-index:50;background:rgba(10,26,51,.92);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid rgba(255,255,255,.06)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:88px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
-.brand img{width:46px;height:46px}
-.brand b{font-family:Montserrat,sans-serif;font-weight:800;letter-spacing:.14em;font-size:19px;display:block;line-height:1}
-.brand small{font-family:Montserrat,sans-serif;font-size:9.5px;letter-spacing:.32em;opacity:.75}
+.brand img{width:64px;height:64px}
+.brand b{font-family:Montserrat,sans-serif;font-weight:800;letter-spacing:.14em;font-size:24px;display:block;line-height:1}
+.brand small{font-family:Montserrat,sans-serif;font-size:10.5px;letter-spacing:.32em;opacity:.8;display:block;margin-top:5px}
 .menu{display:flex;gap:28px;align-items:center}
 .menu a{color:#d8e0ee;text-decoration:none;font-size:14.5px;font-weight:500}
 .menu a:hover{color:#fff}
 .menu .btn{padding:10px 18px;font-size:13.5px}
 @media(max-width:860px){.menu a:not(.btn){display:none}}
 .menu .btn{white-space:nowrap}.only-m{display:none}
-@media(max-width:600px){.nav .brand small{display:none}.only-d{display:none}.only-m{display:inline}.menu .btn{padding:9px 14px}}
+@media(max-width:600px){.nav .wrap{height:74px}.brand img{width:50px;height:50px}.brand b{font-size:20px}.nav .brand small{display:none}.only-d{display:none}.only-m{display:inline}.menu .btn{padding:9px 14px}}
 
 /* hero */
 .hero{position:relative;overflow:hidden;background:radial-gradient(1200px 600px at 85% -10%,#1f4680 0%,transparent 60%),linear-gradient(160deg,var(--navy) 0%,var(--navy2) 70%,#0d2142 100%);color:#fff}
 .hero:after{content:"";position:absolute;inset:auto -10% -1px -10%;height:90px;background:var(--white);clip-path:ellipse(60% 100% at 50% 100%)}
-.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.25fr .9fr;gap:48px;align-items:center;padding-top:84px;padding-bottom:150px}
-.hero h1{font-family:"Playfair Display",Georgia,serif;font-size:clamp(34px,4.8vw,58px);line-height:1.1;margin:16px 0 20px}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.25fr .9fr;gap:48px;align-items:center;padding-top:36px;padding-bottom:140px}
+.hero h1{font-family:"Playfair Display",Georgia,serif;font-size:clamp(34px,4.6vw,56px);line-height:1.1;margin:12px 0 18px}
 .hero h1 em{font-style:normal;color:var(--gold)}
 .hero p{font-size:18.5px;color:#cfd8e8;max-width:560px;margin:0 0 32px}
 .hero .ctas{display:flex;flex-wrap:wrap;gap:14px}
@@ -89,7 +89,7 @@ h2.title{font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:
 .mini li{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid rgba(255,255,255,.08);font-size:15px;color:#dbe3f0}
 .mini li:first-child{border-top:0}
 .mini b{flex:0 0 26px;height:26px;border-radius:50%;background:var(--gold);color:var(--navy);font-family:Montserrat,sans-serif;font-size:13px;display:flex;align-items:center;justify-content:center}
-@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;padding-top:56px;padding-bottom:120px}.hero-card{order:2}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;padding-top:28px;padding-bottom:120px}.hero-card{order:2}}
 
 section{padding:96px 0}
 
@@ -104,6 +104,21 @@ section{padding:96px 0}
 .step .tag{display:inline-block;margin-top:14px;font-size:12px;font-weight:600;color:var(--gold2);background:#fdeedd;border-radius:999px;padding:4px 10px}
 @media(max-width:900px){.timeline{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.timeline{grid-template-columns:1fr;gap:34px}}
+
+/* video */
+#video{background:linear-gradient(180deg,#fff 0%,var(--cream) 100%);padding-top:40px}
+.vid{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}
+.phone{position:relative;margin:0 auto;width:min(320px,82vw);aspect-ratio:9/16;border-radius:38px;padding:12px;background:linear-gradient(160deg,#1b3a6b,#07142a);box-shadow:0 40px 80px -30px rgba(10,26,51,.65),inset 0 0 0 2px rgba(255,255,255,.08)}
+.phone video{width:100%;height:100%;object-fit:cover;border-radius:28px;background:#0a1a33;display:block}
+.phone:before{content:"";position:absolute;top:20px;left:50%;transform:translateX(-50%);width:70px;height:6px;border-radius:6px;background:rgba(255,255,255,.18);z-index:2}
+.badge{position:absolute;right:-18px;bottom:40px;background:var(--gold);color:#fff;font-family:Montserrat,sans-serif;font-weight:800;font-size:13px;padding:10px 14px;border-radius:14px;box-shadow:0 12px 24px -10px rgba(217,106,20,.8)}
+.ssteps{list-style:none;padding:0;margin:26px 0 30px;display:grid;gap:12px}
+.ssteps li{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:15.5px}
+.ssteps b{flex:0 0 32px;height:32px;border-radius:10px;background:var(--navy);color:var(--gold);font-family:Montserrat,sans-serif;display:flex;align-items:center;justify-content:center;font-size:14px}
+.apps{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn-dark{background:var(--navy);color:#fff}
+.apps small{color:var(--muted);font-size:13.5px}
+@media(max-width:900px){.vid{grid-template-columns:1fr;gap:40px}.badge{right:6px}}
 
 /* divida vendida */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
@@ -189,6 +204,7 @@ footer{background:#07142a;color:#9fadc4;font-size:14px;padding:48px 0 30px}
   </a>
   <nav class="menu">
    <a href="#passo">Passo a passo</a>
+   <a href="#video">Vídeo Serasa</a>
    <a href="#divida">Dívida vendida</a>
    <a href="#servicos">Serviços</a>
    <a href="#faq">Dúvidas</a>
@@ -205,7 +221,7 @@ footer{background:#07142a;color:#9fadc4;font-size:14px;padding:48px 0 30px}
    <p>Muitas dívidas são vendidas para fundos de investimento (FIDCs) e empresas de cobrança, e a pessoa nem fica sabendo. A HEAD analisa o seu extrato do Serasa de graça e explica, com calma, o que está acontecendo com o seu CPF.</p>
    <div class="ctas">
     <a class="btn btn-gold" href="https://wa.me/message/G6REZNOCLKUDC1" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Quero a análise gratuita</a>
-    <a class="btn btn-ghost" href="#passo">Ver o passo a passo</a>
+    <a class="btn btn-ghost" href="#video">▶ Ver o vídeo do Serasa</a>
    </div>
    <div class="trust">
     <span><i></i>Análise gratuita</span>
@@ -218,7 +234,7 @@ footer{background:#07142a;color:#9fadc4;font-size:14px;padding:48px 0 30px}
    <h3>COMO COMEÇAR</h3>
    <ul class="mini">
     <li><b>1</b>Chame a HEAD no WhatsApp</li>
-    <li><b>2</b>Tire o extrato do Serasa com a nossa ajuda</li>
+    <li><b>2</b><span>Tire o extrato do Serasa com a nossa ajuda – <a href="#video" style="color:var(--gold)">veja o vídeo</a></span></li>
     <li><b>3</b>Receba a análise gratuita do seu caso</li>
    </ul>
   </aside>
@@ -234,11 +250,42 @@ footer{background:#07142a;color:#9fadc4;font-size:14px;padding:48px 0 30px}
   </div>
   <div class="timeline">
    <div class="step reveal"><div class="num">01</div><h3>Primeiro contato</h3><p>Você chama no WhatsApp e conta o que está acontecendo com o seu nome. Sem compromisso.</p><span class="tag">WhatsApp</span></div>
-   <div class="step reveal"><div class="num">02</div><h3>Extrato do Serasa</h3><p>Mandamos um vídeo curto mostrando como tirar o extrato do Serasa pelo celular, com o seu CPF.</p><span class="tag">Vídeo passo a passo</span></div>
+   <div class="step reveal"><div class="num">02</div><h3>Extrato do Serasa</h3><p>Mandamos um vídeo curto mostrando como tirar o extrato do Serasa pelo celular, com o seu CPF.</p><a class="tag" href="#video" style="text-decoration:none">▶ Assistir ao vídeo</a></div>
    <div class="step reveal"><div class="num">03</div><h3>Análise gratuita</h3><p>Analisamos cada dívida: quem é o credor, a data de cada negativação e se é dívida vendida. Explicamos tudo em linguagem simples.</p><span class="tag">Gratuito</span></div>
    <div class="step reveal"><div class="num">04</div><h3>Carta à empresa</h3><p>Antes de qualquer ação, enviamos um pedido formal à empresa, solicitando o contrato, a prova da venda da dívida e o cálculo. A resposta fica registrada.</p><span class="tag">Tentativa amigável</span></div>
    <div class="step reveal"><div class="num">05</div><h3>Documentos e assinaturas</h3><p>Se fizer sentido seguir, organizamos a sua pasta pedindo um documento de cada vez. Assinatura pelo Gov.br ou por foto.</p><span class="tag">Sem sair de casa</span></div>
    <div class="step reveal"><div class="num">06</div><h3>Advogado parceiro</h3><p>Com tudo pronto, o caso segue para um advogado parceiro, com contrato direto com você. E você é informado de cada etapa.</p><span class="tag">Acompanhamento</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="video">
+ <div class="wrap vid">
+  <div class="reveal">
+   <div class="phone">
+    <video controls playsinline preload="metadata" poster="video-serasa-capa.jpg">
+     <source src="video-serasa.mp4" type="video/mp4">
+     Seu navegador não conseguiu abrir o vídeo. <a href="video-serasa.mp4">Clique aqui para assistir</a>.
+    </video>
+    <div class="badge">⏱ menos de 1 min</div>
+   </div>
+  </div>
+  <div class="reveal">
+   <div class="eyebrow">Vídeo passo a passo</div>
+   <h2 class="title">Como tirar o seu extrato do Serasa pelo celular</h2>
+   <p class="lead">É o primeiro passo para a gente analisar o seu caso. Leva poucos minutos e é de graça, direto no aplicativo do Serasa.</p>
+   <ol class="ssteps">
+    <li><b>1</b>Abra o app do Serasa e digite o seu CPF</li>
+    <li><b>2</b>Receba o código por WhatsApp ou SMS e digite no app</li>
+    <li><b>3</b>Toque em <strong>Serviços</strong>, embaixo, à direita</li>
+    <li><b>4</b>Toque em <strong>Extrato Serasa</strong></li>
+    <li><b>5</b>Toque em <strong>Solicitar novo extrato</strong> e mande para a HEAD</li>
+   </ol>
+   <div class="apps">
+    <a class="btn btn-dark" href="https://play.google.com/store/apps/details?id=br.com.serasaexperian.consumidor" target="_blank" rel="noopener">Baixar o app (Android)</a>
+    <a class="btn btn-gold" href="https://wa.me/message/G6REZNOCLKUDC1" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Mandar meu extrato</a>
+   </div>
+   <p class="apps" style="margin-top:12px"><small>No iPhone: procure "Serasa" na App Store.</small></p>
   </div>
  </div>
 </section>
@@ -337,6 +384,7 @@ footer{background:#07142a;color:#9fadc4;font-size:14px;padding:48px 0 30px}
    <div>
     <h4>Navegue</h4>
     <a href="#passo">Passo a passo</a>
+    <a href="#video">Vídeo: extrato do Serasa</a>
     <a href="#divida">Dívida vendida</a>
     <a href="#servicos">Serviços</a>
     <a href="#faq">Perguntas frequentes</a>
