@@ -122,7 +122,7 @@ p{margin:0}
 .hero .aurora{position:absolute;inset:-20% -10% auto;height:120%;z-index:-2;background:radial-gradient(40% 50% at 78% 18%,rgba(91,124,250,.40),transparent 70%),radial-gradient(35% 45% at 18% 8%,rgba(245,165,74,.20),transparent 70%),radial-gradient(50% 60% at 60% 90%,rgba(22,48,92,.9),transparent 70%);filter:blur(10px)}
 .hero .grid-bg{position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(70% 60% at 50% 30%,#000 40%,transparent 100%);-webkit-mask-image:radial-gradient(70% 60% at 50% 30%,#000 40%,transparent 100%)}
 .hero-in{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
-.hero h1{font-size:clamp(38px,5.2vw,66px);line-height:1.03;font-weight:800;letter-spacing:-.035em;margin:20px 0}
+.hero h1{font-size:clamp(38px,5.2vw,66px);line-height:1.03;font-weight:800;letter-spacing:-.035em;margin:0 0 20px}
 .hero .lede{font-size:clamp(16.5px,1.5vw,19px);color:#b8c3d9;max-width:560px}
 .hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 .stats{display:grid;grid-template-columns:repeat(3,auto);gap:36px;margin-top:42px;padding-top:26px;border-top:1px solid var(--line2);width:max-content;max-width:100%}
@@ -146,11 +146,35 @@ p{margin:0}
 .ui-row small{color:#93a0b8;font-size:12.5px}
 .ui-foot{margin-top:16px;padding:14px;border-radius:14px;background:linear-gradient(135deg,rgba(245,165,74,.16),rgba(245,165,74,.04));border:1px solid rgba(245,165,74,.25);display:flex;gap:12px;align-items:flex-start;font-size:13.5px;color:#f3dcc4}
 .ui-foot svg{flex:none;width:20px;height:20px;color:var(--amber);margin-top:2px}
+.sx-word{font:800 1.05em/1 var(--font-d);letter-spacing:-.03em;color:#e5097f;background:#fff;padding:5px 9px 6px;border-radius:8px}
+.sx-word.lg{font-size:26px;background:none;padding:0}
+.panel-ui.sx{background:#fff;color:#1d1d2b;border:1px solid rgba(255,255,255,.6);padding:0;overflow:hidden;backdrop-filter:none;-webkit-backdrop-filter:none}
+.sx-head{display:flex;align-items:center;justify-content:space-between;padding:18px 20px 14px;border-bottom:1px solid #f0e6ee}
+.sx-ex{font:600 11.5px/1 var(--font);color:#8a6a80;background:#fbeef6;padding:7px 10px;border-radius:999px}
+.sx-title{padding:16px 20px 6px}
+.sx-title small{display:block;color:#e5097f;font:700 12px/1 var(--font-d);letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
+.sx-title b{display:block;font:800 19px/1.2 var(--font-d)}
+.sx-title span{display:block;color:#7b7b8f;font-size:12.5px;margin-top:4px}
+.sx-total{margin:12px 20px 8px;padding:14px 16px;border-radius:14px;background:linear-gradient(135deg,#e5097f,#b3006a);color:#fff;display:flex;justify-content:space-between;align-items:center}
+.sx-total small{display:block;font-size:12px;opacity:.85}
+.sx-total b{font:800 22px/1.2 var(--font-d)}
+.sx-total>span{font:600 12px/1 var(--font);background:rgba(255,255,255,.2);padding:7px 10px;border-radius:999px;white-space:nowrap}
+.sx-item{display:flex;align-items:center;gap:12px;padding:13px 20px;border-top:1px solid #f3eef2}
+.sx-item.hl{background:#fff6ec}
+.sx-ic{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#f4f1f6;color:#6b5b75;font:800 14px var(--font-d)}
+.sx-item.hl .sx-ic{background:#ffe3c4;color:#b4540c}
+.sx-txt{flex:1;min-width:0}
+.sx-txt b{display:block;font:700 14px/1.3 var(--font-d)}
+.sx-txt small{color:#7b7b8f;font-size:12px}
+.sx-val{text-align:right;font:700 14px/1.2 var(--font-d);white-space:nowrap}
+.sx-val em{display:block;margin-top:5px;font:700 10.5px/1 var(--font);font-style:normal;color:#b4540c;background:#ffe9d1;padding:5px 7px;border-radius:999px}
+.sx-val em.ok{color:#15803d;background:#dcfce7}
+.sx-item:last-child{padding-bottom:18px}
 .float-tag{position:absolute;left:-26px;bottom:-22px;background:#fff;color:var(--text);border-radius:16px;padding:12px 14px;box-shadow:var(--sh-2);display:flex;gap:10px;align-items:center;font:600 13.5px var(--font-d)}
 .float-tag i{width:34px;height:34px;border-radius:10px;background:var(--amber-soft);display:grid;place-items:center;font-style:normal}
 .hero-fade{position:absolute;left:0;right:0;bottom:-1px;height:90px;background:linear-gradient(180deg,transparent,var(--bg));z-index:-1}
 @media(max-width:980px){.hero{padding:112px 0 80px}.hero-in{grid-template-columns:1fr;gap:56px}.panel-ui,.mock:hover .panel-ui{transform:none}.float-tag{left:10px}}
-@media(max-width:560px){.hero h1{font-size:clamp(33px,9.6vw,44px)}.hero .ctas .btn{width:100%}.stats{grid-template-columns:repeat(3,1fr);gap:12px;width:100%}.stats b{font-size:18px}.stats span{font-size:12px}.ui-row{padding:12px}.chip{font-size:10.5px;padding:6px 8px}}
+@media(max-width:560px){.hero h1{font-size:clamp(33px,9.6vw,44px)}.hero .ctas .btn{width:100%}.stats{grid-template-columns:repeat(3,1fr);gap:12px;width:100%}.stats b{font-size:18px}.stats span{font-size:12px}.sx-item{padding:12px 14px;gap:10px}.sx-head,.sx-title{padding-left:14px;padding-right:14px}.sx-total{margin-inline:14px}.sx-ic{width:32px;height:32px}.sx-txt b{font-size:13px}.sx-val{font-size:13px}}
 
 section{padding:120px 0;position:relative}
 @media(max-width:760px){section{padding:84px 0}.head{margin-bottom:40px}}
@@ -178,6 +202,12 @@ a.tag:hover{background:#ffe6c7}
 .phone{position:relative;width:min(310px,76vw);aspect-ratio:9/19;margin-inline:auto;border-radius:46px;padding:11px;background:linear-gradient(160deg,#25324d,#060b18 60%);box-shadow:0 50px 90px -35px rgba(6,11,24,.65),inset 0 0 0 1.5px rgba(255,255,255,.12)}
 .phone:before{content:"";position:absolute;top:22px;left:50%;transform:translateX(-50%);width:84px;height:24px;border-radius:20px;background:#000;z-index:3;pointer-events:none}
 .phone video{width:100%;height:100%;object-fit:cover;border-radius:36px;background:var(--ink)}
+.play-ov{position:absolute;inset:11px;border-radius:36px;border:0;cursor:pointer;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:linear-gradient(180deg,rgba(6,11,24,.05),rgba(6,11,24,.55));color:#fff;transition:opacity .3s}
+.play-ov span{width:82px;height:82px;border-radius:50%;display:grid;place-items:center;background:var(--grad-amber);color:#1a0d02;box-shadow:0 0 0 10px rgba(245,165,74,.25),0 20px 40px -10px rgba(0,0,0,.6);transition:transform .25s var(--ease)}
+.play-ov span svg{width:34px;height:34px;margin-left:5px}
+.play-ov b{font:700 15px var(--font-d);background:rgba(6,11,24,.7);padding:8px 14px;border-radius:999px}
+.play-ov:hover span{transform:scale(1.08)}
+.play-ov.off{opacity:0;pointer-events:none}
 .badge{position:absolute;top:70px;right:-34px;z-index:4;background:#fff;border-radius:14px;padding:10px 13px;box-shadow:var(--sh-2);font:700 13px var(--font-d);display:flex;gap:8px;align-items:center}
 .badge i{width:9px;height:9px;border-radius:50%;background:#ef4444;box-shadow:0 0 0 5px rgba(239,68,68,.15);animation:pulse 1.8s infinite}
 @keyframes pulse{50%{box-shadow:0 0 0 9px rgba(239,68,68,0)}}
@@ -186,6 +216,15 @@ a.tag:hover{background:#ffe6c7}
 .slist li:hover{transform:translateX(4px);border-color:#f3c899}
 .slist li:before{counter-increment:v;content:counter(v);flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:var(--ink);color:var(--amber);font:800 13px var(--font-d)}
 .row-btns{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.dl-t{font:700 15px var(--font-d);margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.dl-t .sx-word{border:1px solid #f3d3e6}
+.stores{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:16px}
+.store{display:inline-flex;align-items:center;gap:12px;height:58px;padding:0 20px 0 16px;border-radius:14px;background:#000;color:#fff;text-decoration:none;box-shadow:var(--sh-1);transition:transform .2s var(--ease),box-shadow .2s}
+.store:hover{transform:translateY(-2px);box-shadow:var(--sh-2)}
+.store svg{width:28px;height:28px;flex:none}
+.store small{display:block;font:500 11px/1.2 var(--font);opacity:.8}
+.store b{display:block;font:700 18px/1.15 var(--font-d)}
+@media(max-width:560px){.stores{display:grid;grid-template-columns:1fr}.store{justify-content:flex-start}.send{width:100%}}
 .note{font-size:13.5px;color:var(--muted);margin-top:14px}
 @media(max-width:980px){.vid{grid-template-columns:1fr;gap:56px}.badge{right:-8px}}
 @media(max-width:560px){.row-btns .btn{width:100%}}
@@ -363,12 +402,11 @@ footer{background:#040812;color:#93a0b8;padding:72px 0 34px;font-size:14.5px}
  <div class="grid-bg" aria-hidden="true"></div>
  <div class="container hero-in">
   <div>
-   <span class="pill dark rv"><span class="dot"></span>Análise gratuita · Atendimento 100% online</span>
    <h1 class="rv" style="--d:.05s">Nome negativado por uma dívida que você <span class="grad-text">não reconhece?</span></h1>
    <p class="lede rv" style="--d:.1s">Muitas dívidas são vendidas para fundos de investimento (FIDCs) e empresas de cobrança, e a pessoa nem fica sabendo. A HEAD analisa o seu extrato do Serasa e explica, com calma, o que está acontecendo com o seu CPF.</p>
    <div class="ctas rv" style="--d:.15s">
     <a class="btn btn-primary" href="https://wa.me/message/G6REZNOCLKUDC1" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Quero a análise gratuita</a>
-    <a class="btn btn-glass" href="#video"><svg><use href="#i-play"/></svg>Ver o vídeo do Serasa</a>
+    <a class="btn btn-glass js-play" href="#video"><svg><use href="#i-play"/></svg>Ver o vídeo do <span class="sx-word">serasa</span></a>
    </div>
    <div class="stats rv" style="--d:.2s">
     <div><b>R$ 0</b><span>pela análise</span></div>
@@ -378,15 +416,13 @@ footer{background:#040812;color:#93a0b8;padding:72px 0 34px;font-size:14.5px}
   </div>
   <div class="mock rv" style="--d:.15s">
    <div class="glow" aria-hidden="true"></div>
-   <div class="panel-ui" role="img" aria-label="Exemplo ilustrativo de análise de um extrato do Serasa">
-    <div class="ui-top">
-     <div class="who"><div class="av">CPF</div><div><small>Análise do extrato</small><b>Seu Serasa, item por item</b></div></div>
-     <span class="chip info">Exemplo</span>
-    </div>
-    <div class="ui-row"><div><b>Banco de varejo</b><small>Cartão · incluída em 2022</small></div><span class="chip ok">Reconhecida</span></div>
-    <div class="ui-row"><div><b>Fundo FIDC</b><small>Dívida vendida · sem aviso</small></div><span class="chip warn">Verificar cessão</span></div>
-    <div class="ui-row"><div><b>Empresa de cobrança</b><small>Origem não informada</small></div><span class="chip warn">Pedir contrato</span></div>
-    <div class="ui-foot"><svg><use href="#i-scale"/></svg><span>Antes de qualquer ação, enviamos uma carta à empresa pedindo contrato, prova da cessão e cálculo.</span></div>
+   <div class="panel-ui sx" role="img" aria-label="Exemplo ilustrativo de um extrato do Serasa">
+    <div class="sx-head"><span class="sx-word lg">serasa</span><span class="sx-ex">Exemplo ilustrativo</span></div>
+    <div class="sx-title"><small>Extrato Serasa</small><b>Seu extrato, item por item</b><span>CPF ***.***.***-**</span></div>
+    <div class="sx-total"><div><small>Total de dívidas negativadas</small><b>R$ 4.829,01</b></div><span>3 dívidas</span></div>
+    <div class="sx-item"><div class="sx-ic">B</div><div class="sx-txt"><b>Banco de varejo</b><small>Cartão de crédito · inclusão 03/2022</small></div><div class="sx-val">R$ 1.204,10<em class="ok">Reconhecida</em></div></div>
+    <div class="sx-item hl"><div class="sx-ic">F</div><div class="sx-txt"><b>Fundo de investimento (FIDC)</b><small>Cessão de crédito · inclusão 08/2024</small></div><div class="sx-val">R$ 3.180,00<em>Dívida vendida</em></div></div>
+    <div class="sx-item"><div class="sx-ic">C</div><div class="sx-txt"><b>Empresa de cobrança</b><small>Origem não informada · inclusão 05/2025</small></div><div class="sx-val">R$ 444,91<em>Verificar</em></div></div>
    </div>
    <div class="float-tag"><i>📄</i>Resposta registrada com data</div>
   </div>
@@ -420,6 +456,7 @@ footer{background:#040812;color:#93a0b8;padding:72px 0 34px;font-size:14.5px}
      <source src="video-serasa.mp4" type="video/mp4">
      <a href="video-serasa.mp4">Assistir ao vídeo</a>
     </video>
+    <button class="play-ov" id="playOv" type="button" aria-label="Assistir ao vídeo do Serasa"><span><svg><use href="#i-play"/></svg></span><b>Toque para assistir</b></button>
     <div class="badge"><i></i>Menos de 1 min</div>
    </div>
   </div>
@@ -434,11 +471,12 @@ footer{background:#040812;color:#93a0b8;padding:72px 0 34px;font-size:14.5px}
     <li><span>Toque em <strong>Extrato Serasa</strong></span></li>
     <li><span>Toque em <strong>Solicitar novo extrato</strong> e mande para a HEAD</span></li>
    </ol>
-   <div class="row-btns">
-    <a class="btn btn-dark" href="https://play.google.com/store/apps/details?id=br.com.serasaexperian.consumidor" target="_blank" rel="noopener">Baixar o app (Android)</a>
-    <a class="btn btn-primary" href="https://wa.me/message/G6REZNOCLKUDC1" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Mandar meu extrato</a>
+   <p class="dl-t">Baixe o app do <span class="sx-word">serasa</span></p>
+   <div class="stores">
+    <a class="store" href="https://play.google.com/store/apps/details?id=br.com.serasaexperian.consumidor" target="_blank" rel="noopener" aria-label="Baixar o app do Serasa no Google Play (Android)"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M3.6 2.3 13.5 12l-9.9 9.7c-.4-.2-.6-.6-.6-1.1V3.4c0-.5.2-.9.6-1.1z"/><path fill="#34A853" d="M3.6 2.3 13.5 12l3.3-3.3L5 2.2c-.5-.3-1-.3-1.4.1z"/><path fill="#EA4335" d="M3.6 21.7 13.5 12l3.3 3.3L5 21.8c-.5.3-1 .3-1.4-.1z"/><path fill="#FBBC04" d="m16.8 8.7 3.9 2.2c1.1.6 1.1 1.6 0 2.2l-3.9 2.2-3.3-3.3z"/></svg><span><small>Android · disponível no</small><b>Google Play</b></span></a>
+    <a class="store" href="https://apps.apple.com/br/app/serasa-consulta-cpf-e-score/id1102452668" target="_blank" rel="noopener" aria-label="Baixar o app do Serasa na App Store (iPhone)"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.2 1.8-3.27 1.88-3.32-1.03-1.5-2.62-1.7-3.18-1.72-1.35-.14-2.64.8-3.33.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.19-1.54 2.67-.39 6.62 1.11 8.79.73 1.06 1.6 2.25 2.74 2.21 1.1-.04 1.52-.71 2.85-.71 1.33 0 1.7.71 2.87.69 1.19-.02 1.94-1.08 2.66-2.15.84-1.23 1.19-2.42 1.2-2.48-.03-.01-2.3-.88-2.31-3.54zM14.2 6.13c.6-.74 1.01-1.75.9-2.77-.87.04-1.93.58-2.55 1.31-.56.65-1.05 1.69-.92 2.69.97.07 1.96-.49 2.57-1.23z"/></svg><span><small>iPhone · baixar na</small><b>App Store</b></span></a>
    </div>
-   <p class="note">No iPhone: procure "Serasa" na App Store.</p>
+   <a class="btn btn-primary send" href="https://wa.me/message/G6REZNOCLKUDC1" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Mandar meu extrato para a HEAD</a>
   </div>
  </div>
 </section>
@@ -612,6 +650,12 @@ footer{background:#040812;color:#93a0b8;padding:72px 0 34px;font-size:14.5px}
   const fab=$('#fab');new IntersectionObserver(([e])=>fab.classList.toggle('hide',e.isIntersecting)).observe(document.querySelector('footer'));
  }else{document.querySelectorAll('.rv').forEach(el=>el.classList.add('in'))}
  const f=$('#quiz'),bar=$('#bar'),res=$('#result'),t=$('#rTitle'),p=$('#rText');
+ const vid=document.querySelector('#video video'),ov=$('#playOv');
+ const tocar=()=>{vid.play().catch(()=>{})};
+ ov.addEventListener('click',tocar);
+ vid.addEventListener('play',()=>ov.classList.add('off'));
+ vid.addEventListener('ended',()=>ov.classList.remove('off'));
+ document.querySelectorAll('.js-play').forEach(a=>a.addEventListener('click',()=>setTimeout(tocar,450)));
  f.addEventListener('submit',e=>e.preventDefault());
  f.addEventListener('change',()=>{
   const v=n=>(f.querySelector('input[name='+n+']:checked')||{}).value;
